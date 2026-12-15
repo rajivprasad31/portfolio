@@ -1,2 +1,20 @@
-# portfolio
-My personal portfolio
+# Rajiv Prasad: Portfolio
+
+A portfolio site that I am building in public to practise forward deployed engineering.
+
+**Live site:** https://portfolio.rajiv-sony31.workers.dev
+
+## Built so far
+- Static page with HTML and CSS
+- Hosted on Cloudflare Workers
+- Automatic deployment on every commit to the main branch
+
+## Planned
+- Python API and database for enquiries
+- AI assistant that answers questions about my work
+- ServiceNow integration
+- MCP server for my project list
+
+## Structure
+- `site/`: web pages and styles
+- `wrangler.jsonc`: deployment settings
