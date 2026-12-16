@@ -1,7 +1,10 @@
 {
   "name": "portfolio",
+  "main": "api/src/entry.py",
   "compatibility_date": "2026-12-15",
+  "compatibility_flags": ["python_workers"],
   "assets": {
-    "directory": "./site"
+    "directory": "./site",
+    "run_worker_first": ["/api/*"]
   }
 }
